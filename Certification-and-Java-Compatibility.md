@@ -1,0 +1,1 @@
+Tencent Kona JKD11 has passed the [Java Compatibility Kit (JCK)](http://openjdk.java.net/groups/conformance/JckAccess/). 
