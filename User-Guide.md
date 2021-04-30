@@ -5,6 +5,11 @@
 - Support new features such as large GC optimization, memory resource cost optimization, and continuous optimization for scenarios such as big data, machine learning, cloud scenarios, and microservices
 - Quarterly synchronization to ensure safe updates
 
+### ZGC optimization
+
+- FEAT(zgc): Concurrent Class Unloading，Reduce pause time by 50%
+- FEAT(zgc): Redesign C2 load barrier，Improve ZGC stability
+
 ### G1 GC optimizations
 
 - Backport of JEP 344: Abortable Mixed Collections for G1 GC
