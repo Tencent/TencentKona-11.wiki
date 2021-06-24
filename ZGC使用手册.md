@@ -43,14 +43,6 @@
 ```
 
 
-## ZMarkStackSpaceLimit
-ZGC进行堆扫描使用的Mark Stack的上限。当前由于ZGC对于Mark Stack占用较多，当发现当前应用存在Mark Stack占用过多可调整该上限。默认为8G。
-
-具体用法，如需要调整到20g，则
-```
--XX:ZMarkStackSpaceLimit=20g
-```
-
 
 # 注意事项
 
