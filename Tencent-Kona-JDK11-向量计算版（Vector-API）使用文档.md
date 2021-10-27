@@ -1,7 +1,7 @@
 作者：傅杰
 
 # Vector API 接口
-使用接口见Release：Tencent Kona JDK 11.0.8-GA for Vector API下的java doc.
+使用接口见Release：Tencent Kona JDK 11.0.8-GA for Vector API 对应的java doc。
 
 # Vector API注意事项
 Vector API使用的SIMD指令和CPU型号强相关，所以生产使用一定要确保相关CPU型号预先测试过，否则可能导致性能和稳定性问题。
