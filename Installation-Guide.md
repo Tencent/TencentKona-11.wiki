@@ -20,7 +20,7 @@ OpenJDK 64-Bit Server VM TencentKonaJDK (build 11.0.9.1-ga+1, mixed mode)
 ## Use Docker
 ### 1. Get docker image
 
-`~# ccr.ccs.tencentyun.com/konajdk_repo/tencent_konajdk_11`
+`~# docker pull konajdk/konajdk:11`
 
 ### 2. check local images, get `IMAGE ID`
 
@@ -28,8 +28,8 @@ OpenJDK 64-Bit Server VM TencentKonaJDK (build 11.0.9.1-ga+1, mixed mode)
 
 Output
 ```
-REPOSITORY                                               TAG                    IMAGE ID            CREATED             SIZE
-ccr.ccs.tencentyun.com/konajdk_repo/tencent_konajdk_11   latest                 966c8a22b746        18 hours ago        423MB
+REPOSITORY                                               TAG                      IMAGE ID            CREATED             SIZE
+konajdk/konajdk                                          11                       0ff4d468680e        2 hours ago         417MB
 ```
 
 ### 3. Verify Java version
@@ -38,7 +38,7 @@ ccr.ccs.tencentyun.com/konajdk_repo/tencent_konajdk_11   latest                 
 
 Output should contain "Tencent Kona"
 ```
-openjdk version "11.0.9.1-ga" 2020-11-04
-OpenJDK Runtime Environment TencentKonaJDK (build 11.0.9.1-ga+1)
-OpenJDK 64-Bit Server VM TencentKonaJDK (build 11.0.9.1-ga+1, mixed mode)
+openjdk version "11.0.14-ga" 2022-02-17
+OpenJDK Runtime Environment TencentKonaJDK (build 11.0.14-ga+1)
+OpenJDK 64-Bit Server VM TencentKonaJDK (build 11.0.14-ga+1, mixed mode)
 ```
